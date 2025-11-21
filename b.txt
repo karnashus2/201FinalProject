@@ -1,0 +1,14 @@
+"The Autobiography of Malcolm X","Malcolm X","Non-fiction",4230,423,"N/A",audioBook
+"Meditations","Marcus Aurelius","Self-Help",2340,234,"N/A",audioBook
+"War and Peace","Lev Tolstoy","Historical Fiction",6005,"N/A",1201,printedBook
+"Of Mice and Men","John Steinbeck","Tragedy",535,"N/A",107,printedBook
+"Двенадцать Стульев","Илья Ильф и Евгений Петров","приключенческий",2870,"N/A",574,printedBook
+"Rolling Stone","J.K. Rowling","Romance",1510,"N/A",302,printedBook
+"Hobbit","R.Tolkien","Anime",2520,252,"N/A",audioBook
+"Midnight's Children","Salman Rushdie","Adventure",2175,"N/A",435,printedBook
+"Fathers and Children","E. Turgenev","Russian LIt",1560,"N/A",312,printedBook
+"How to Win Friends and Meet People","D. Carnegie","Self Help",2520,252,"N/A",audioBook
+"Dune","F. Herbert","Fantasy",2990,"N/A",598,printedBook
+"Simulacra and Simulation","Jean Baudrillard","Philosophy",1760,"N/A",352,printedBook
+"The Name of The Rose","Umberto Eco","Historical Fiction",3620,"N/A",724,printedBook
+"Secret Agent","Joseph Conrad","Historical Fiction",7320,732,"N/A",audioBook
