@@ -123,6 +123,7 @@ public class BookApplication {
 
         //
         int type = input.nextLine().charAt(0);
+        type = type - '0';
         System.out.print("Title: ");
         String title = input.nextLine().trim();
 
@@ -351,4 +352,5 @@ public class BookApplication {
             System.out.println("Error: File not found!" + e.getMessage() + "\n");
         }
     }
+
 }
